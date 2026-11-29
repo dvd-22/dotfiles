@@ -30,6 +30,17 @@ return {
             -- 2. Ensure it's in the servers list to trigger setup
             servers = {
                 prolog_lsp = {},
+                -- Minimal Python support: hover (<K>), goto definition (<gd>), etc.
+                -- Mason installs pyright automatically from this list.
+                pyright = {
+                    settings = {
+                        python = {
+                            analysis = {
+                                typeCheckingMode = "off", -- keep navigation/docs without type-check noise
+                            },
+                        },
+                    },
+                },
             },
         },
     },
