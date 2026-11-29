@@ -122,6 +122,7 @@ function y() {
 # For a full list of active aliases, run `alias`.
 # LOS PUSE AQUI PARA PODER TENERLOS EN LOS DOTFILES
 alias zshconfig="nvim ~/.zshrc"
+alias open="xdg-open"
 alias o="xdg-open"
 alias rmfr="/bin/rm" # borrar fr fr
 alias rm="trash-put"
@@ -135,6 +136,7 @@ alias sysenn="sudo systemctl enable --now"
 alias sysdi="sudo systemctl disable"
 alias sysin="sudo systemctl disable --now"
 alias sysres="sudo systemctl restart"
+alias ff="fastfetch"
 
 # Created by `pipx` on 2025-10-02 08:07:42
 export PATH="$PATH:/home/dvd/.local/bin"
