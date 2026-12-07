@@ -1,12 +1,10 @@
 return {
     "Olical/conjure",
-    ft = { "clojure", "fennel", "python", "lua", "racket" }, -- Filetypes to enable
+    ft = { "clojure", "fennel", "lua", "racket" }, -- No Python: Pyright owns <K>/<gd> there
     lazy = true,
     init = function()
-        -- Map the prefix to a key of your choice (default is <localleader>)
-        -- Example: vim.g["conjure#mapping#prefix"] = ","
-
-        -- Disable specific features if they conflict with other plugins
-        -- Example: vim.g["conjure#mapping#doc_word"] = false
+        -- Conjure's own FileType autocmds cover this list once it loads, so keep
+        -- Python out of it as well to avoid its <K>/<gd> mappings overriding LSP.
+        vim.g["conjure#filetypes"] = { "clojure", "fennel", "lua", "racket" }
     end,
 }
